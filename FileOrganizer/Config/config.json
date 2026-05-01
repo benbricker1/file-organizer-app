@@ -1,0 +1,36 @@
+{
+  "SourceFolder": "C:\\test\\ai_test_unsorted_folder",
+  "DestinationFolder": "C:\\test\\TestOrganized",
+  "DryRun": false,
+  "Rules": [
+    {
+      "Extension": ".pdf",
+      "CategoryFolder": "PDFs"
+    },
+    {
+      "Extension": ".jpg",
+      "CategoryFolder": "Images"
+    },
+    {
+      "Extension": ".png",
+      "CategoryFolder": "Images"
+    },
+    {
+      "Extension": ".docx",
+      "CategoryFolder": "Documents"
+    },
+    {
+      "Extension": ".txt",
+      "CategoryFolder": "TextFiles"
+    },
+    {
+      "Extension": ".zip",
+      "CategoryFolder": "Archives"
+    }
+  ],
+  "IgnoredExtensions": [ ".tmp" ],
+  "OpenAi": {
+    "ApiKey": "",
+    "Model": "gpt-5.4-mini"
+  }
+}
